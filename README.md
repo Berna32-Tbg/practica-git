@@ -1,4 +1,4 @@
 # Practica Git
 
 App de ejemplo.
-Version: 1.0
+Version: 2.0 (rediseno)
